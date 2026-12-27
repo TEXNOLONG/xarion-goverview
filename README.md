@@ -1,3 +1,9 @@
+# XARION / goverview
+
+A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+
+---
+
 goverview
 =========
 goverview - Get an overview of the list of URLs
